@@ -1,319 +1,95 @@
-<!DOCTYPE html>
-<html lang="it">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lulú Nails — Centro Unghie Centocelle, Roma</title>
-<meta name="description" content="Lulú Nails: Centro estetico a Centocelle: semipermanente, ricostruzione in gel e allungamento di alta qualità, con un'accoglienza calorosa. Largo Agosta, 30, Roma. Prenota su WhatsApp.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2230%22%20fill%3D%22%23c2571b%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2241%22%20font-size%3D%2224%22%20font-family%3D%22Arial%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%3ELU%3C/text%3E%3C/svg%3E">
-<style>:root{--acc:#c2571b;--grad:linear-gradient(135deg,#e8833a,#a34a15)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:15px;line-height:1.55;color:#2b2b2b;background:#fdfcfa}
-a{color:var(--acc);text-decoration:none}
-header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #eee;box-shadow:0 1px 6px rgba(0,0,0,.05)}
-.hwrap{max-width:960px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:9px}
-.logo .mark{width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex:0 0 auto}
-.logo .nm{font-size:17px;font-weight:700;letter-spacing:.2px;line-height:1.15}
-.logo .zn{font-size:12px;color:#888}
-nav{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
-nav a{font-size:13.5px;padding:6px 10px;border-radius:20px;color:#444;border:1px solid transparent}
-nav a.on{background:var(--acc);color:#fff}
-main{max-width:960px;margin:0 auto;padding:0 14px 30px}
-.page{display:none}.page.on{display:block}
-.hero{border-radius:0 0 18px 18px;background:var(--grad);color:#fff;padding:30px 18px 26px;text-align:center}
-.hero h1{font-size:26px;line-height:1.2;margin-bottom:8px}
-.hero p{font-size:14.5px;opacity:.95;max-width:560px;margin:0 auto 16px}
-.btn{display:inline-block;padding:8px 16px;border-radius:22px;font-size:14px;font-weight:600;border:1px solid transparent;cursor:pointer}
-.btn-w{background:#fff;color:var(--acc)}
-.btn-o{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
-.btn-a{background:var(--acc);color:#fff}
-.btn-g{background:#fff;color:#444;border-color:#ddd}
-.btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-.sec{padding:22px 2px 4px}
-.sec h2{font-size:19px;margin-bottom:4px}
-.sec .sub{font-size:13.5px;color:#777;margin-bottom:14px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
-.card{border:1px solid #eee;border-radius:12px;padding:14px;background:#fff}
-.card h3{font-size:15px;margin-bottom:4px}
-.card p{font-size:13.5px;color:#666}
-.card .pr{font-weight:700;color:var(--acc);margin-top:6px;font-size:14px}
-.strip{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.chip{flex:1 1 150px;background:#fff;border:1px solid #eee;border-radius:12px;padding:11px 13px;font-size:13.5px}
-.chip b{display:block;font-size:13px;color:#888;font-weight:600;margin-bottom:2px}
-.grp{margin-bottom:18px}
-.grp h3{font-size:15.5px;margin-bottom:8px;padding-bottom:5px;border-bottom:2px solid var(--acc);display:inline-block}
-.row{display:flex;justify-content:space-between;gap:12px;padding:9px 2px;border-bottom:1px solid #f0ecea;font-size:14px}
-.row .d{color:#777;font-size:12.5px}
-.row .p{font-weight:700;white-space:nowrap;color:var(--acc)}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.tile{border-radius:12px;min-height:110px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px}
-.tile-lb{color:#fff;font-size:13px;font-weight:600;text-align:center}
-.rev{border-left:3px solid var(--acc);background:#fff;border-radius:0 10px 10px 0;padding:12px 14px;margin-bottom:10px;font-size:14px}
-.rev b{font-size:13px}
-.rev .st{color:#e8a100;font-size:13px;letter-spacing:1px}
-table.hours{width:100%;border-collapse:collapse;font-size:14px}
-table.hours td{padding:7px 2px;border-bottom:1px solid #f0ecea}
-table.hours td:last-child{text-align:right;font-weight:600}
-form.bk{background:#fff;border:1px solid #eee;border-radius:12px;padding:16px;display:grid;gap:10px;max-width:520px}
-form.bk label{font-size:13px;font-weight:600;color:#555}
-form.bk input,form.bk select,form.bk textarea{width:100%;padding:9px 10px;border:1px solid #ddd;border-radius:8px;font-size:14px;font-family:inherit}
-form.bk textarea{min-height:64px;resize:vertical}
-.cta-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-footer{border-top:1px solid #eee;padding:18px 14px 26px;text-align:center;font-size:12.5px;color:#999;max-width:960px;margin:0 auto}
-footer .disc{font-size:12px;color:#aaa}
-@media(max-width:420px){.hero h1{font-size:22px}body{font-size:14px}.hwrap{padding:8px 10px}nav a{font-size:12.5px;padding:5px 8px}}
-</style>
+<!DOCTYPE html><html lang="it"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lulú Nails — Centro estetico in Largo Agosta, Roma</title><meta name="description" content="Semipermanente, ricostruzione gel, pedicure e nail art a Centocelle. Aperto anche la domenica.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23F2A7BB%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27Georgia%27%20font-size%3D%2730%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-size:16px;line-height:1.6;overflow-x:hidden;padding-bottom:78px}
+a{text-decoration:none;color:inherit}img,svg{max-width:100%}
+.hdr{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;padding:10px 16px}
+.brand{flex:1;min-width:0;line-height:1.15}.brand b{font-size:17px;font-weight:800;white-space:nowrap}
+.brand small{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.75}
+.burger{width:48px;height:48px;flex:0 0 48px;border:0;cursor:pointer;font-size:22px;display:grid;place-items:center;background:none;color:inherit}
+.nav-d{display:none;gap:24px;font-size:15px;font-weight:600}
+@media(min-width:820px){.burger{display:none}.nav-d{display:flex}section{padding:84px 24px}.sticky{display:none}body{padding-bottom:0}}
+.mpanel{position:fixed;inset:0;z-index:90;display:none}.mpanel.open{display:block}
+.mpanel nav a{display:flex;align-items:center;min-height:54px;font-size:15.5px}
+section{padding:56px 20px}.wrap{max-width:1080px;margin:auto}
+input,select,textarea{width:100%;padding:14px;font-size:16px;margin:6px 0 14px;font-family:inherit;border:1px solid #0002;border-radius:10px;background:#fff;color:#222}
+label{font-size:14px;font-weight:600}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:6px}
+.sticky a{display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:14.5px;line-height:1.15;min-height:42px;padding:9px 6px}
+footer{padding:34px 20px 20px;font-size:13px;opacity:.85}
 
-<style id="mfix">
-/* Mobile user-friendly override 2026-12-14 */
-html{-webkit-text-size-adjust:100%}
-img,video{max-width:100%;height:auto}
-@media (max-width:640px){
-  body{font-size:16px!important;line-height:1.6;padding-bottom:76px}
-  .wrap{padding-left:16px!important;padding-right:16px!important}
-  h1{font-size:31px!important;line-height:1.18!important}
-  h2{font-size:24px!important;line-height:1.25!important}
-  h3{font-size:18px!important}
-  p,li{font-size:16px}
-  small,.note,.sub{font-size:13.5px!important}
-  section{padding-top:34px!important;padding-bottom:34px!important}
-  .hero{padding-top:30px!important;padding-bottom:30px!important}
-  .hero p,.lead{font-size:16.5px!important;line-height:1.6}
-  header .topbar{padding-top:8px!important;padding-bottom:8px!important}
-  nav a{min-height:44px;display:inline-flex;align-items:center;font-size:14px!important;padding:8px 14px!important}
-  .btn,button,.btns a,.hero-cta a{min-height:50px;display:inline-flex;align-items:center;justify-content:center;font-size:15.5px!important;padding:12px 20px!important}
-  .btns,.hero-cta{flex-direction:column;align-items:stretch}
-  .btns .btn,.hero-cta .btn,.hero-cta a{width:100%}
-  input,select,textarea{font-size:16px!important;min-height:50px;padding:12px 14px!important;width:100%}
-  .grid,.cards,.serv-grid,.tiles,.spec-grid{grid-template-columns:1fr!important;gap:12px!important}
-  .card,.tile,.spec-card,.serv{padding:18px!important}
-  table{font-size:14.5px}
-  .tel-top{font-size:14px!important;padding:10px 4px}
-}
-html,body{overflow-x:hidden!important}
-#mfix-bar a{width:auto!important;max-width:none!important;min-width:0}
-article,.svc,.card,.tile,.spec-card,.serv,.hero-photo,.actionbar{max-width:100%!important;box-sizing:border-box!important}
-#mfix-bar{display:none}
-@media (max-width:640px){
-  #mfix-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:999;gap:8px;
-    padding:10px 12px calc(10px + env(safe-area-inset-bottom));
-    background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
-    border-top:1px solid rgba(0,0,0,.12);box-shadow:0 -4px 18px rgba(0,0,0,.10)}
-  #mfix-bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:50px;
-    border-radius:14px;font-size:15.5px;font-weight:700;text-decoration:none;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-  #mfix-bar .mf-call{background:#1c1c1e;color:#fff}
-  #mfix-bar .mf-wa{background:#25d366;color:#fff}
-  #mfix-bar .mf-book{background:#b98a2f;color:#fff}
-}
-</style>
-<style id="mmenu">
-/* Mobile menu (hamburger) 2026-12-15 */
-#mmenu-btn,#mmenu-panel,#mmenu-backdrop{display:none}
-@media (max-width:768px){
-  header nav{display:none!important}
-  header .nav-cta,header .tel-top,header .btn{display:none!important}
-  header .wrap{padding-right:76px!important}
-  #mmenu-btn{display:flex;position:fixed;top:10px;right:12px;z-index:1004;
-    width:52px;height:48px;align-items:center;justify-content:center;
-    background:#1c1c1e;color:#fff;border:none;border-radius:14px;cursor:pointer;
-    font-size:24px;line-height:1;box-shadow:0 4px 16px rgba(0,0,0,.25);
-    font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-  #mmenu-backdrop{display:block;position:fixed;inset:0;z-index:1002;
-    background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s}
-  #mmenu-panel{display:block;position:fixed;top:0;right:0;bottom:0;z-index:1003;
-    width:min(84vw,340px);background:#fff;color:#1c1c1e;
-    transform:translateX(105%);transition:transform .28s ease;
-    box-shadow:-8px 0 30px rgba(0,0,0,.25);overflow-y:auto;
-    padding:18px 18px calc(90px + env(safe-area-inset-bottom));
-    font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-  body.mmenu-open{overflow:hidden}
-  body.mmenu-open #mmenu-backdrop{opacity:1;pointer-events:auto}
-  body.mmenu-open #mmenu-panel{transform:translateX(0)}
-  #mmenu-panel .mm-head{display:flex;align-items:center;justify-content:space-between;
-    font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8a8a8e;
-    padding:4px 2px 14px;border-bottom:1px solid #eee}
-  #mmenu-close{width:48px;height:48px;border:none;background:#f2f2f4;border-radius:14px;
-    font-size:22px;cursor:pointer;color:#1c1c1e;display:flex;align-items:center;justify-content:center}
-  #mmenu-panel a,#mmenu-panel button.mm-link{display:flex;align-items:center;justify-content:space-between;
-    width:100%;min-height:56px;padding:14px 6px;font-size:18px;font-weight:600;color:#1c1c1e;
-    text-decoration:none;background:none;border:none;border-bottom:1px solid #f0f0f2;
-    cursor:pointer;text-align:left;font-family:inherit}
-  #mmenu-panel .mm-link .mm-arrow{color:#c7c7cc;font-size:20px}
-  #mmenu-panel .mm-current{color:#b98a2f}
-  #mmenu-panel .mm-cta{margin-top:18px;justify-content:center!important;background:#b98a2f!important;
-    color:#fff!important;border-radius:16px;border-bottom:none!important;min-height:54px}
-  #mmenu-panel .mm-call{margin-top:10px;justify-content:center!important;background:#1c1c1e!important;
-    color:#fff!important;border-radius:16px;border-bottom:none!important;min-height:54px}
-}
-</style>
-<style id="mhead-fix">
-/* Mobile header fix 2026-12-15: one menu only, compact logo+tagline */
-@media (max-width:768px){
-  header nav,header button,header .menu-btn,header .burger,header .call,header .callbtn,
-  header .mobile-nav,header .nav-cta,header .tel-top,header .cta,header a.btn{display:none!important}
-  header .wrap,header .hwrap,header .topbar,header .bar,header .nav-in,header .header-in{
-    display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:10px!important;
-    padding-top:8px!important;padding-bottom:8px!important;padding-right:72px!important;min-height:0!important}
-  header .logo,header .brand{display:flex!important;align-items:center!important;gap:9px!important;
-    min-width:0!important;max-width:100%!important;flex:1 1 auto!important;overflow:hidden!important;
-    font-size:17px!important;line-height:1.15!important;white-space:nowrap!important}
-  header .logo>span,header .brand>span,header .brand{min-width:0!important;overflow:hidden!important}
-  header .logo br,header .brand br{display:none!important}
-  header .logo img,header .brand img,header .mono img{height:38px!important;width:auto!important;
-    max-width:150px!important;max-height:38px!important;object-fit:contain!important;flex:0 0 auto!important}
-  header .logo svg,header .brand svg{width:36px!important;height:36px!important;flex:0 0 auto!important}
-  header .mark,header .logo-mark,header .mono{width:36px!important;height:36px!important;min-width:36px!important;
-    font-size:14px!important;display:flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important}
-  header .logo-name,header .name,header .brand-name,header .nm,header .logo b,header .brand b{
-    display:block!important;font-size:15.5px!important;line-height:1.15!important;white-space:nowrap!important;
-    overflow:hidden!important;text-overflow:ellipsis!important;max-width:calc(100vw - 140px)!important}
-  header .logo-sub,header .sub,header .brand-sub,header .zn,header .logo small,header .brand small,
-  header .logo>span>span:not(.name):not(.nm),header .brand>span>span:not(.name):not(.brand-name){
-    display:block!important;font-size:10.5px!important;line-height:1.2!important;letter-spacing:.07em!important;
-    white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;
-    max-width:calc(100vw - 140px)!important;margin-top:1px!important}
-  header .toli{font-size:20px!important}header .salon,header .eur{font-size:11px!important;letter-spacing:.1em!important}
-  #mmenu-btn{top:8px!important;right:12px!important;width:48px!important;height:44px!important}
-}
-</style>
-<style id="mhead-fix2">
-/* 2026-12-15 v3: static menu button, instant open, smaller menu font, tagline < name */
-@media (max-width:768px){
-  #mmenu-btn{touch-action:manipulation!important;-webkit-tap-highlight-color:transparent!important;user-select:none!important}
-  #mmenu-panel{transition:none!important;will-change:transform!important}
-  #mmenu-backdrop{transition:none!important}
-  #mmenu-close,.mm-link{touch-action:manipulation!important;-webkit-tap-highlight-color:transparent!important}
-  .mm-link{font-size:15.5px!important;font-weight:550!important;min-height:50px!important;padding:11px 6px!important}
-  .mm-link .mm-arrow{font-size:17px!important}
-  .mm-head{font-size:12px!important}
-  header .logo-name.logo-name.logo-name.logo-name,header .brand-name.brand-name.brand-name.brand-name,
-  header .name.name.name.name,header .nm.nm.nm.nm,header .logo b,header .brand b{
-    font-size:17px!important;line-height:1.15!important;font-weight:700!important}
-  header .brand{font-size:17px!important}
-  header .logo-sub,header .sub,header .brand-sub,header .zn,header .logo small,header .brand small,
-  header .logo>span>span:not(.name):not(.nm):not(.logo-name):not(.brand-name),
-  header .brand>span>span:not(.name):not(.brand-name):not(.logo-name):not(.nm){
-    font-size:9.5px!important;line-height:1.2!important;letter-spacing:.04em!important;font-weight:500!important}
-  header .topbar{padding-top:8px!important;padding-bottom:8px!important;min-height:0!important}
-  header .salon,header .eur{font-size:10px!important}
-}
-</style>
-</head>
-<body><!-- mmenu-static: button in HTML, visible on first paint --><div id="mmenu-backdrop"></div><div id="mmenu-panel" role="dialog" aria-label="Menu di navigazione"><div class="mm-head"><span>Menu</span><button id="mmenu-close" type="button" aria-label="Chiudi il menu">×</button></div><a class="mm-link mm-current" href="#home"><span>Home</span><span class="mm-arrow">›</span></a><a class="mm-link" href="#servizi"><span>Servizi &amp; Prezzi</span><span class="mm-arrow">›</span></a><a class="mm-link" href="#chi-siamo"><span>Chi Siamo</span><span class="mm-arrow">›</span></a><a class="mm-link" href="#contatti"><span>Contatti</span><span class="mm-arrow">›</span></a></div><button id="mmenu-btn" type="button" aria-label="Apri il menu" aria-expanded="false">☰</button>
-<header><div class="hwrap">
-<div class="logo"><span class="mark">LU</span><span><span class="nm">Lulú Nails</span><br><span class="zn">Centro unghie · Centocelle, Roma</span></span></div>
-<nav>
-<a href="#home" data-p="home" class="on">Home</a>
-<a href="#servizi" data-p="servizi">Servizi &amp; Prezzi</a>
-<a href="#chi-siamo" data-p="chi-siamo">Chi Siamo</a>
-<a href="#contatti" data-p="contatti">Contatti</a>
-</nav></div></header>
-<main>
-<section class="page on" id="home">
-<div class="hero"><h1>Unghie belle, prezzi onesti</h1><p>Centro estetico a Centocelle: semipermanente, ricostruzione in gel e allungamento di alta qualità, con un'accoglienza calorosa.</p>
-<div class="btns"><a class="btn btn-w" href="https://wa.me/393778453405?text=Buongiorno%21%20Vorrei%20prenotare%20un%20appuntamento%20presso%20Lul%C3%BA%20Nails.">Prenota su WhatsApp</a>
-<a class="btn btn-o" href="tel:+393778453405">Chiama 377 845 3405</a></div></div>
-<div class="sec"><h2>I nostri servizi</h2><p class="sub">Cura delle mani e dei piedi con prodotti professionali e igiene garantita.</p>
-<div class="cards"><div class="card"><h3>Semipermanente mani</h3><p>Manicure con semipermanente, lunga durata.</p><div class="pr">€ 28</div></div><div class="card"><h3>Ricostruzione gel</h3><p>Ricostruzione in gel, effetto naturale.</p><div class="pr">€ 55</div></div><div class="card"><h3>Pedicure</h3><p>Pedicure completa con semipermanente.</p><div class="pr">€ 28</div></div><div class="card"><h3>Nail art</h3><p>Decorazioni personalizzate a mano.</p><div class="pr">da € 5</div></div></div>
-<div class="strip">
-<div class="chip"><b>Dove siamo</b>Largo Agosta, 30, 00171 Roma</div>
-<div class="chip"><b>Orari</b>Lun–Sab 09:00–20:00 · Dom 10:00–19:00</div>
-<div class="chip"><b>Telefono</b><a href="tel:+393778453405">+39 377 845 3405</a></div>
-</div>
-<div style="margin-top:16px"><a class="btn btn-a" href="#servizi">Vedi listino prezzi</a> <a class="btn btn-g" href="#contatti">Come raggiungerci</a></div>
+body{font-family:'Nunito Sans',system-ui,sans-serif;background:#FFF9F0;color:#33302E}
+.hdr{background:rgba(255,249,240,.92);backdrop-filter:blur(8px)}
+.logo{width:42px;height:42px;flex:0 0 42px;background:#F2A7BB;border-radius:50%;display:grid;place-items:center;font-family:Quicksand,'Nunito Sans',sans-serif;font-weight:700;font-size:19px;color:#fff}
+.brand b{font-family:Quicksand,'Nunito Sans',sans-serif;font-weight:700}
+.burger{background:#7FB5A8;color:#fff;border-radius:999px;width:52px;flex-basis:52px;height:44px}
+.hero{padding:52px 20px 70px;position:relative;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55}
+.b1{width:240px;height:240px;background:#F6C453;top:-90px;right:-70px}.b2{width:170px;height:170px;background:#F2A7BB;bottom:-70px;left:-50px}.b3{width:110px;height:110px;background:#7FB5A8;top:44%;right:6%}
+.hero .wrap{position:relative}
+.pill{display:inline-block;background:#fff;border:2px solid #33302E;border-radius:999px;padding:6px 14px;font-weight:800;font-size:13px}
+h1{font-family:Quicksand,'Nunito Sans',sans-serif;font-weight:700;font-size:clamp(40px,11vw,78px);line-height:1.05;margin:18px 0}
+h1 .hl{background:#F6C453;border-radius:14px;padding:0 12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+h2{font-family:Quicksand,'Nunito Sans',sans-serif;font-weight:700;font-size:clamp(29px,7vw,44px);margin-bottom:16px}
+.sub{max-width:520px;font-size:17px}
+.btn{display:inline-block;margin-top:24px;background:#33302E;color:#FFF9F0;padding:16px 30px;border-radius:999px;font-weight:800;border:0;font-size:16px;cursor:pointer}
+.bento{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.tile{border-radius:26px;padding:22px;min-height:150px}
+.tile h3{font-family:Quicksand,'Nunito Sans',sans-serif;font-size:19px;margin-bottom:6px}.tile p{font-size:14.5px;opacity:.85}
+.tile .pr{display:inline-block;background:#fff;border-radius:999px;font-weight:800;padding:3px 12px;margin-top:12px}
+.t-mint{background:#D8ECE6}.t-pink{background:#FBE0E8}.t-butter{background:#FBEBC8}.t-lilac{background:#E6DEF5}
+@media(min-width:820px){.bento{grid-template-columns:repeat(4,1fr)}}
+.wave{display:block;width:100%;height:34px}
+.list{background:#fff;border-radius:26px;padding:10px 22px}
+.row{display:flex;align-items:baseline;padding:14px 0;border-top:2px dashed #33302E22}.row:first-child{border-top:0}
+.row .pr{margin-left:auto;font-weight:800;white-space:nowrap}
+.mpanel{background:rgba(51,48,46,.4)}.mpanel .sheet{position:absolute;left:0;right:0;bottom:0;background:#FFF9F0;border-radius:28px 28px 0 0;padding:20px 20px 34px}
+.mpanel .grab{width:52px;height:5px;border-radius:99px;background:#33302E33;margin:0 auto 16px}
+.mpanel nav a{background:#fff;border-radius:999px;padding:6px 20px;margin-bottom:10px;font-weight:800;font-family:Quicksand,'Nunito Sans',sans-serif}
+.mpanel nav a:nth-child(2){background:#D8ECE6}.mpanel nav a:nth-child(3){background:#FBE0E8}.mpanel nav a:nth-child(4){background:#FBEBC8}.mpanel nav a:nth-child(5){background:#E6DEF5}
+.sticky{left:14px;right:14px;bottom:12px;background:rgba(255,255,255,.28);backdrop-filter:blur(14px);border-radius:999px;padding:6px;border:1px solid #33302E22}
+.sticky a{flex:1;border-radius:999px;background:#7FB5A8;color:#fff}.sticky a:nth-child(2){background:#F2A7BB}.sticky a:nth-child(3){background:#F6C453;color:#33302E}
+.tel{font-family:Quicksand,'Nunito Sans',sans-serif;font-weight:700;font-size:24px}.maplink{font-weight:800;text-decoration:underline}.addr{font-size:18px;font-weight:700}
+</style></head><body>
+<header class="hdr"><div class="logo">Lú</div><div class="brand"><b>Lulú Nails</b><small>Centro estetico · Largo Agosta</small></div><nav class="nav-d"><a href="#servizi">Servizi</a><a href="#listino">Listino</a><a href="#chi-siamo">Chi siamo</a><a href="#prenota">Prenota</a><a href="#contatti">Contatti</a></nav><button class="burger" id="burger" aria-label="Apri menu">☰</button></header><div class="mpanel" id="mp"><div class="sheet"><div class="grab"></div><nav><a href="#servizi">Servizi</a><a href="#listino">Listino</a><a href="#chi-siamo">Chi siamo</a><a href="#prenota">Prenota</a><a href="#contatti">Contatti</a></nav></div></div><section class="hero"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+<div class="wrap"><span class="pill">Aperto anche la domenica</span>
+<h1>Unghie belle,<br><span class="hl">prezzi onesti.</span></h1>
+<p class="sub">Semipermanente, gel e allungamento di alta qualità, con un'accoglienza calorosa in Largo Agosta.</p>
+<a class="btn" href="https://wa.me/393778453405?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento.">Prenota su WhatsApp</a></div></section>
+<section id="servizi"><div class="wrap"><h2>Servizi</h2><div class="bento">
+<div class="tile t-mint"><h3>Semipermanente</h3><p>Mani curate, colore che dura.</p><span class="pr">€28</span></div><div class="tile t-pink"><h3>Ricostruzione gel</h3><p>Effetto naturale, forma perfetta.</p><span class="pr">€55</span></div><div class="tile t-butter"><h3>Pedicure</h3><p>Completa, con semipermanente.</p><span class="pr">€28</span></div><div class="tile t-lilac"><h3>Nail art</h3><p>Decorazioni a mano, su misura.</p><span class="pr">da €5</span></div>
+</div></div></section>
+<section id="listino"><div class="wrap"><h2>Listino</h2><div class="list">
+<div class="row"><span>Manicure classica</span><span class="pr">€15</span></div><div class="row"><span>Allungamento gel</span><span class="pr">€60</span></div><div class="row"><span>Copertura gel</span><span class="pr">€45</span></div><div class="row"><span>Ritocco gel</span><span class="pr">€40</span></div><div class="row"><span>Laminazione ciglia</span><span class="pr">€50</span></div><div class="row"><span>Extension ciglia</span><span class="pr">€60</span></div><div class="row"><span>Rimozione semipermanente</span><span class="pr">€10</span></div>
+</div><p style="margin-top:12px;opacity:.75">Prezzi indicativi, da confermare in negozio.</p></div></section>
+<section id="chi-siamo"><div class="wrap"><h2>Chi siamo</h2>
+<p style="max-width:600px">Lulú Nails è il centro estetico di Largo Agosta: qualità alta, prezzi chiari e orari comodi — anche la domenica mattina.</p></div></section>
+<section id="prenota" class=""><div class="wrap"><h2>Prenota</h2>
+<p class="sub">Scegli servizio, giorno e orario: la richiesta parte su WhatsApp, la conferma arriva in chat.</p>
+<form id="bf"><label>Servizio</label><select id="bs"><option>Semipermanente</option><option>Ricostruzione gel</option><option>Pedicure</option><option>Nail art</option><option>Manicure classica</option><option>Laminazione ciglia</option></select>
+<label>Giorno preferito</label><input type="date" id="bd">
+<label>Orario preferito</label><input type="time" id="bt">
+<label>Il tuo nome</label><input id="bn" placeholder="Nome e cognome">
+<button class="btn" type="submit">Invia su WhatsApp</button></form></div></section>
+<section id="contatti" class=""><div class="wrap"><h2>Dove siamo</h2>
+<p class="addr">Largo Agosta 30, 00171 Roma</p><p>Lun–Sab 09:00–20:00 · Dom 10:00–19:00</p>
+<p><a class="tel" href="tel:+393778453405">+39 377 845 3405</a></p>
+<p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Lul%C3%BA%20Nails%20Largo%20Agosta%2030%2C%2000171%20Roma" target="_blank" rel="noopener">Apri in Google Maps →</a></p>
 </div></section>
-<section class="page" id="servizi">
-<div class="sec"><h2>Servizi &amp; Prezzi</h2><p class="sub">Prezzi indicativi: il costo finale dipende dalla lunghezza e dallo stato delle unghie. Prenota su WhatsApp per confermare.</p>
-<div class="grp"><h3>Manicure</h3><div class="row"><div>Manicure con semipermanente<div class="d">Manicure completa con semipermanente.</div></div><span class="p">€ 28</span></div><div class="row"><div>Manicure classica<div class="d">Manicure con smalto normale.</div></div><span class="p">€ 15</span></div><div class="row"><div>Rimozione semipermanente<div class="d">Rimozione delicata e cura dell'unghia.</div></div><span class="p">€ 10</span></div><div class="row"><div>Nail art<div class="d">Decorazioni a mano, per unghia.</div></div><span class="p">da € 5</span></div></div><div class="grp"><h3>Pedicure</h3><div class="row"><div>Pedicure con semipermanente<div class="d">Pedicure con semipermanente piedi.</div></div><span class="p">€ 28</span></div><div class="row"><div>Semipermanente piedi<div class="d">Solo applicazione semipermanente piedi.</div></div><span class="p">€ 25</span></div><div class="row"><div>Pedicure classica<div class="d">Pedicure con smalto normale.</div></div><span class="p">€ 25</span></div></div><div class="grp"><h3>Ricostruzione</h3><div class="row"><div>Ricostruzione gel<div class="d">Allungamento in gel con cartina.</div></div><span class="p">€ 55</span></div><div class="row"><div>Allungamento gel<div class="d">Allungamento con gel o acrygel.</div></div><span class="p">€ 60</span></div><div class="row"><div>Copertura gel<div class="d">Copertura in gel su unghia naturale.</div></div><span class="p">€ 45</span></div><div class="row"><div>Ritocco gel<div class="d">Ritocco dopo 3–4 settimane.</div></div><span class="p">€ 40</span></div></div><div class="grp"><h3>Ciglia</h3><div class="row"><div>Laminazione ciglia<div class="d">Ciglia incurvate e nutrite.</div></div><span class="p">€ 50</span></div><div class="row"><div>Extension ciglia<div class="d">Applicazione extension ciglia.</div></div><span class="p">€ 60</span></div></div></div></section>
-<section class="page" id="chi-siamo">
-<div class="sec"><h2>Chi Siamo</h2><p class="sub">Centocelle, Roma</p><p style="margin-bottom:14px">Lulú Nails è un nail studio in Largo Agosta, a Centocelle. Il personale è gentile, professionale e attento alle esigenze di ogni cliente: semipermanente, ricostruzione con gel e allungamento di alta qualità, a prezzi convenienti, in un ambiente accogliente.</p>
-<div class="gal"><div class="tile" style="background:linear-gradient(135deg,#f59e5b,#a34a15)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M10 3h4M11 3v3l-1.5 2v9a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2V8L13 6V3"/><path d="M8.5 12h7"/></svg></span><span class="tile-lb">Semipermanente</span></div><div class="tile" style="background:linear-gradient(135deg,#fbbf77,#c2571b)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11V5.5a1.5 1.5 0 0 1 3 0V10m0-4.5v-1a1.5 1.5 0 0 1 3 0V10m0-4a1.5 1.5 0 0 1 3 0v7m0-3a1.5 1.5 0 0 1 3 0v5a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.3L4.6 15a1.6 1.6 0 0 1 2.6-1.8L8 14.5"/></svg></span><span class="tile-lb">Ricostruzione gel</span></div><div class="tile" style="background:linear-gradient(135deg,#e8833a,#7c3a10)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span><span class="tile-lb">Nail art</span></div><div class="tile" style="background:linear-gradient(135deg,#fcd3a1,#c2571b)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="3.2"/><circle cx="7" cy="13" r="3.2"/><circle cx="17" cy="13" r="3.2"/><circle cx="12" cy="12" r="1.4" fill="#fff"/></svg></span><span class="tile-lb">Pedicure</span></div><div class="tile" style="background:linear-gradient(135deg,#f59e5b,#8a3d12)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.6"/></svg></span><span class="tile-lb">Laminazione ciglia</span></div><div class="tile" style="background:linear-gradient(135deg,#fbbf77,#a34a15)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v7a5 5 0 0 0 10 0V6"/><path d="M7 6.5h2M17 6.5h-2"/><path d="M12 15v6"/></svg></span><span class="tile-lb">Cura dei piedi</span></div></div>
-<div style="height:18px"></div><h2 style="font-size:17px;margin-bottom:10px">Cosa dicono le clienti</h2>
-<div class="rev"><span class="st">★★★★★</span><p>“Personale gentile e professionale, semipermanente di alta qualità a prezzi convenienti.”</p><b>— Chiara</b></div><div class="rev"><span class="st">★★★★★</span><p>“Ambiente caloroso, ti offrono anche un caffè. Ricostruzione perfetta.”</p><b>— Valentina</b></div></div></section>
-<section class="page" id="contatti">
-<div class="sec"><h2>Contatti</h2><p class="sub">Prenota in pochi secondi: compila il modulo e invia la richiesta su WhatsApp.</p>
-<p style="margin-bottom:6px"><b>Indirizzo:</b> Largo Agosta, 30, 00171 Roma</p>
-<p style="margin-bottom:6px"><b>Telefono:</b> <a href="tel:+393778453405">+39 377 845 3405</a></p>
-<p style="margin-bottom:12px"><b>WhatsApp:</b> <a href="https://wa.me/393778453405">Scrivici su WhatsApp</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Lul%C3%BA+Nails+Largo+Agosta%2C+30+Roma" target="_blank" rel="noopener">Apri in Google Maps</a></p>
-<h3 style="font-size:15px;margin-bottom:6px">Orari di apertura</h3>
-<table class="hours"><tr><td>Lunedì</td><td>09:00 – 20:00</td></tr><tr><td>Martedì</td><td>09:00 – 20:00</td></tr><tr><td>Mercoledì</td><td>09:00 – 20:00</td></tr><tr><td>Giovedì</td><td>09:00 – 20:00</td></tr><tr><td>Venerdì</td><td>09:00 – 20:00</td></tr><tr><td>Sabato</td><td>09:00 – 20:00</td></tr><tr><td>Domenica</td><td>10:00 – 19:00</td></tr></table>
-<div style="height:18px"></div>
-<h3 style="font-size:15px;margin-bottom:8px">Prenota online</h3>
-<form class="bk" id="bk">
-<label>Nome e cognome<input name="nome" required placeholder="Es. Maria Rossi"></label>
-<label>Telefono<input name="tel" type="tel" placeholder="Es. 333 000 0000"></label>
-<label>Trattamento<select name="servizio"><option>Manicure con semipermanente</option><option>Manicure classica</option><option>Rimozione semipermanente</option><option>Nail art</option><option>Pedicure con semipermanente</option><option>Semipermanente piedi</option><option>Pedicure classica</option><option>Ricostruzione gel</option><option>Allungamento gel</option><option>Copertura gel</option><option>Ritocco gel</option><option>Laminazione ciglia</option><option>Extension ciglia</option></select></label>
-<label>Data preferita<input name="data" type="date"></label>
-<label>Orario preferito<select name="ora"><option>Mattina</option><option>Primo pomeriggio</option><option>Tardo pomeriggio</option><option>Sera</option></select></label>
-<label>Note<textarea name="note" placeholder="Allergie, richieste particolari, colore preferito…"></textarea></label>
-<button class="btn btn-a" type="submit">Invia richiesta su WhatsApp</button>
-</form></div></section>
-</main>
-<footer>
-<p><b>Lulú Nails</b> · Largo Agosta, 30, 00171 Roma · <a href="tel:+393778453405">+39 377 845 3405</a></p>
-<p class="disc">Sito dimostrativo — prezzi e orari indicativi, da confermare con il salone.</p>
-</footer>
-
+<footer><div class="wrap">Lulú Nails · Largo Agosta 30, 00171 Roma · Sito dimostrativo — prezzi e orari da confermare in negozio.</div></footer><div class="sticky"><a href="https://wa.me/393778453405?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento.">WhatsApp</a><a href="tel:+393778453405">Chiama</a><a href="#listino">Prezzi</a></div>
 <script>
-function show(){var h=(location.hash||'#home').replace('#','');if(!['home','servizi','chi-siamo','contatti'].includes(h))h='home';
-document.querySelectorAll('.page').forEach(function(s){s.classList.toggle('on',s.id===h)});
-document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.dataset.p===h)});window.scrollTo(0,0);}
-window.addEventListener('hashchange',show);show();
-document.getElementById('bk').addEventListener('submit',function(e){e.preventDefault();
-var f=new FormData(e.target);
-var msg='Buongiorno Lulú Nails! Vorrei prenotare:%0A• Nome: '+encodeURIComponent(f.get('nome'))
-+'%0A• Telefono: '+encodeURIComponent(f.get('tel'))
-+'%0A• Trattamento: '+encodeURIComponent(f.get('servizio'))
-+'%0A• Data: '+encodeURIComponent(f.get('data')||'da concordare')
-+'%0A• Orario: '+encodeURIComponent(f.get('ora'))
-+'%0A• Note: '+encodeURIComponent(f.get('note')||'-');
-window.open('https://wa.me/393778453405?text='+msg,'_blank');});
-</script>
-
-<div id="mfix-bar"><a class="mf-call" href="tel:+393778453405">Chiama</a><a class="mf-wa" href="https://wa.me/393778453405?text=Buongiorno%21%20Vorrei%20prenotare%20un%20appuntamento%20presso%20Lul%C3%BA%20Nails." target="_blank" rel="noopener">WhatsApp</a><a class="mf-book" href="#contatti">Prenota</a></div>
-<script id="mmenu-fast">
-/* Bind static menu (already in HTML): pointerdown toggle, suppress follow-up click */
-(function(){
-  var btn=document.getElementById('mmenu-btn');
-  var close=document.getElementById('mmenu-close');
-  var backdrop=document.getElementById('mmenu-backdrop');
-  var panel=document.getElementById('mmenu-panel');
-  if(!btn||btn.dataset.fast) return;
-  btn.dataset.fast='1';
-  var last=0;
-  function toggle(open){
-    last=Date.now();
-    document.body.classList.toggle('mmenu-open',open);
-    btn.setAttribute('aria-expanded',open?'true':'false');
-    btn.setAttribute('aria-label',open?'Chiudi il menu':'Apri il menu');
-    btn.innerHTML=open?'\u00d7':'\u2630';
-  }
-  btn.addEventListener('pointerdown',function(e){
-    e.preventDefault();toggle(!document.body.classList.contains('mmenu-open'));
-  },{passive:false});
-  if(close) close.addEventListener('pointerdown',function(e){e.preventDefault();toggle(false);},{passive:false});
-  if(backdrop) backdrop.addEventListener('pointerdown',function(e){e.preventDefault();toggle(false);},{passive:false});
-  [btn,close,backdrop].forEach(function(el){
-    if(!el) return;
-    el.addEventListener('click',function(e){
-      if(Date.now()-last<600){e.preventDefault();e.stopImmediatePropagation();}
-    },true);
-  });
-  if(panel) panel.querySelectorAll('.mm-link').forEach(function(a){
-    a.addEventListener('click',function(e){
-      toggle(false);
-      var go=a.getAttribute('data-mm-go');
-      if(go){
-        e.preventDefault();
-        var orig=document.querySelector('header nav button[data-go="'+go+'"]');
-        if(orig) orig.click();
-      }
-    });
-  });
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')toggle(false);});
-})();
-</script>
-</body>
-</html>
+var p=document.getElementById('mp'),b=document.getElementById('burger');
+function tog(o){p.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
+b.addEventListener('pointerdown',function(e){e.preventDefault();tog(true)});
+p.addEventListener('pointerdown',function(e){if(e.target===p||e.target.closest('[data-close]')||e.target.closest('a'))tog(false)});
+var bf=document.getElementById('bf');
+if(bf)bf.addEventListener('submit',function(e){e.preventDefault();
+var m='Ciao, vorrei prenotare: '+document.getElementById('bs').value;
+var d=document.getElementById('bd').value,t=document.getElementById('bt').value,n=document.getElementById('bn').value;
+if(d)m+=' il '+d;if(t)m+=' alle '+t;if(n)m+='. Sono '+n;
+window.open('https://wa.me/393778453405?text='+encodeURIComponent(m),'_blank');});
+</script></body></html>
