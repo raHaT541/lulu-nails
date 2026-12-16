@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="it"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lulú Nails — Centro estetico in Largo Agosta, Roma</title><meta name="description" content="Semipermanente, ricostruzione gel, pedicure e nail art a Centocelle. Aperto anche la domenica.">
+<title>Lulú Nails — Centro estetico in Largo Agosta, Roma</title><meta name="description" content="Semipermanente, gel, pedicure e nail art. Aperto la domenica.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23F2A7BB%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27Georgia%27%20font-size%3D%2730%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
@@ -21,6 +21,23 @@ label{font-size:14px;font-weight:600}
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:6px}
 .sticky a{display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:14.5px;line-height:1.15;min-height:42px;padding:9px 6px}
 footer{padding:34px 20px 20px;font-size:13px;opacity:.85}
+
+.phero{padding:52px 20px 30px}.phero .wrap{max-width:1080px;margin:auto}
+.crumb{font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.65;font-weight:700;margin-bottom:10px}
+.nav-d a{opacity:.75;padding:6px 2px}.nav-d a.on{opacity:1}
+details{padding:16px 0;border-top:1px solid #8884}details summary{cursor:pointer;font-weight:700;font-size:16.5px;list-style:none}
+details summary::-webkit-details-marker{display:none}details p{opacity:.82;margin-top:8px;max-width:640px}
+.hours{width:100%;max-width:460px;border-collapse:collapse}.hours td{padding:11px 0;border-top:1px solid #8884}
+.hours td:last-child{text-align:right;font-weight:700}
+.steps{display:grid;gap:14px;margin-top:8px}@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+.cta-band{text-align:center}
+.mpanel nav a.on{font-weight:800}
+@media(min-width:820px){.sticky{display:none!important}body{padding-bottom:0!important}}
+@keyframes mfade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes mright{from{transform:translateX(105%)}to{transform:none}}
+@keyframes mleft{from{transform:translateX(-105%)}to{transform:none}}
+@keyframes mdown{from{transform:translateY(-105%)}to{transform:none}}
+@keyframes mup{from{transform:translateY(105%)}to{transform:none}}
 
 body{font-family:'Nunito Sans',system-ui,sans-serif;background:#FFF9F0;color:#33302E}
 .hdr{background:rgba(255,249,240,.92);backdrop-filter:blur(8px)}
@@ -54,38 +71,40 @@ h2{font-family:Quicksand,'Nunito Sans',sans-serif;font-weight:700;font-size:clam
 .sticky{left:14px;right:14px;bottom:12px;background:rgba(255,255,255,.28);backdrop-filter:blur(14px);border-radius:999px;padding:6px;border:1px solid #33302E22}
 .sticky a{flex:1;border-radius:999px;background:#7FB5A8;color:#fff}.sticky a:nth-child(2){background:#F2A7BB}.sticky a:nth-child(3){background:#F6C453;color:#33302E}
 .tel{font-family:Quicksand,'Nunito Sans',sans-serif;font-weight:700;font-size:24px}.maplink{font-weight:800;text-decoration:underline}.addr{font-size:18px;font-weight:700}
+
+.nav-d a.on{color:#33302E;box-shadow:inset 0 -4px 0 #F6C453;border-radius:4px}
+.mpanel{background:rgba(51,48,46,.42)}
+.mpanel .sheet{position:absolute;left:0;right:0;bottom:0;background:#FFF9F0;border-radius:30px 30px 0 0;padding:16px 18px 30px}
+.mpanel.open .sheet{animation:mup .36s cubic-bezier(.2,.9,.3,1)}
+.mpanel .grab{width:52px;height:5px;border-radius:99px;background:#33302E33;margin:0 auto 16px}
+.mpanel nav{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mpanel nav a{display:flex;align-items:center;justify-content:center;text-align:center;font-family:Quicksand,'Nunito Sans',sans-serif;font-weight:700;font-size:16.5px;border-radius:22px;padding:16px 10px;min-height:60px;background:#fff}
+.mpanel nav a:nth-child(1){background:#FBEBC8}.mpanel nav a:nth-child(2){background:#D8ECE6}
+.mpanel nav a:nth-child(3){background:#FBE0E8}.mpanel nav a:nth-child(4){background:#E6DEF5}
+.mpanel nav a:nth-child(5){background:#F6C453;grid-column:1/-1}
+.mpanel nav a.on{outline:3px solid #33302E;outline-offset:-3px}
+.mpanel .x{display:block;margin:16px auto 0;width:48px;height:48px;border-radius:50%;border:2px solid #33302E;background:#fff;font-size:18px;cursor:pointer}
+.phero{padding-top:48px}.phero h1{font-size:clamp(38px,10vw,64px)}
+.steps>div{border-radius:24px;padding:20px;background:#D8ECE6}
+.steps>div:nth-child(2){background:#FBE0E8}.steps>div:nth-child(3){background:#FBEBC8}
+.steps h3{font-family:Quicksand,'Nunito Sans',sans-serif;margin-bottom:6px}
+details{border-top:2px dashed #33302E22}
 </style></head><body>
-<header class="hdr"><div class="logo">Lú</div><div class="brand"><b>Lulú Nails</b><small>Centro estetico · Largo Agosta</small></div><nav class="nav-d"><a href="#servizi">Servizi</a><a href="#listino">Listino</a><a href="#chi-siamo">Chi siamo</a><a href="#prenota">Prenota</a><a href="#contatti">Contatti</a></nav><button class="burger" id="burger" aria-label="Apri menu">☰</button></header><div class="mpanel" id="mp"><div class="sheet"><div class="grab"></div><nav><a href="#servizi">Servizi</a><a href="#listino">Listino</a><a href="#chi-siamo">Chi siamo</a><a href="#prenota">Prenota</a><a href="#contatti">Contatti</a></nav></div></div><section class="hero"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+<header class="hdr"><div class="logo">Lú</div><div class="brand"><b>Lulú Nails</b><small>Centro estetico · Largo Agosta</small></div><nav class="nav-d"><a href="index.html" class="on">Home</a><a href="servizi.html" class="">Servizi</a><a href="listino.html" class="">Listino</a><a href="prenota.html" class="">Prenota</a><a href="contatti.html" class="">Contatti</a></nav><button class="burger" id="burger" aria-label="Apri menu">☰</button></header><div class="mpanel" id="mp"><div class="sheet"><div class="grab"></div>
+<nav><a href="index.html" class="on">Home</a><a href="servizi.html" class="">Servizi</a><a href="listino.html" class="">Listino</a><a href="prenota.html" class="">Prenota</a><a href="contatti.html" class="">Contatti</a></nav><button class="x" data-close aria-label="Chiudi menu">✕</button></div></div><section class="hero"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
 <div class="wrap"><span class="pill">Aperto anche la domenica</span>
 <h1>Unghie belle,<br><span class="hl">prezzi onesti.</span></h1>
 <p class="sub">Semipermanente, gel e allungamento di alta qualità, con un'accoglienza calorosa in Largo Agosta.</p>
-<a class="btn" href="https://wa.me/393778453405?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento.">Prenota su WhatsApp</a></div></section>
-<section id="servizi"><div class="wrap"><h2>Servizi</h2><div class="bento">
-<div class="tile t-mint"><h3>Semipermanente</h3><p>Mani curate, colore che dura.</p><span class="pr">€28</span></div><div class="tile t-pink"><h3>Ricostruzione gel</h3><p>Effetto naturale, forma perfetta.</p><span class="pr">€55</span></div><div class="tile t-butter"><h3>Pedicure</h3><p>Completa, con semipermanente.</p><span class="pr">€28</span></div><div class="tile t-lilac"><h3>Nail art</h3><p>Decorazioni a mano, su misura.</p><span class="pr">da €5</span></div>
-</div></div></section>
-<section id="listino"><div class="wrap"><h2>Listino</h2><div class="list">
-<div class="row"><span>Manicure classica</span><span class="pr">€15</span></div><div class="row"><span>Allungamento gel</span><span class="pr">€60</span></div><div class="row"><span>Copertura gel</span><span class="pr">€45</span></div><div class="row"><span>Ritocco gel</span><span class="pr">€40</span></div><div class="row"><span>Laminazione ciglia</span><span class="pr">€50</span></div><div class="row"><span>Extension ciglia</span><span class="pr">€60</span></div><div class="row"><span>Rimozione semipermanente</span><span class="pr">€10</span></div>
-</div><p style="margin-top:12px;opacity:.75">Prezzi indicativi, da confermare in negozio.</p></div></section>
-<section id="chi-siamo"><div class="wrap"><h2>Chi siamo</h2>
-<p style="max-width:600px">Lulú Nails è il centro estetico di Largo Agosta: qualità alta, prezzi chiari e orari comodi — anche la domenica mattina.</p></div></section>
-<section id="prenota" class=""><div class="wrap"><h2>Prenota</h2>
-<p class="sub">Scegli servizio, giorno e orario: la richiesta parte su WhatsApp, la conferma arriva in chat.</p>
-<form id="bf"><label>Servizio</label><select id="bs"><option>Semipermanente</option><option>Ricostruzione gel</option><option>Pedicure</option><option>Nail art</option><option>Manicure classica</option><option>Laminazione ciglia</option></select>
-<label>Giorno preferito</label><input type="date" id="bd">
-<label>Orario preferito</label><input type="time" id="bt">
-<label>Il tuo nome</label><input id="bn" placeholder="Nome e cognome">
-<button class="btn" type="submit">Invia su WhatsApp</button></form></div></section>
-<section id="contatti" class=""><div class="wrap"><h2>Dove siamo</h2>
-<p class="addr">Largo Agosta 30, 00171 Roma</p><p>Lun–Sab 09:00–20:00 · Dom 10:00–19:00</p>
-<p><a class="tel" href="tel:+393778453405">+39 377 845 3405</a></p>
-<p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Lul%C3%BA%20Nails%20Largo%20Agosta%2030%2C%2000171%20Roma" target="_blank" rel="noopener">Apri in Google Maps →</a></p>
-</div></section>
-<footer><div class="wrap">Lulú Nails · Largo Agosta 30, 00171 Roma · Sito dimostrativo — prezzi e orari da confermare in negozio.</div></footer><div class="sticky"><a href="https://wa.me/393778453405?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento.">WhatsApp</a><a href="tel:+393778453405">Chiama</a><a href="#listino">Prezzi</a></div>
+<a class="btn" href="prenota.html">Prenota su WhatsApp</a></div></section>
+<section><div class="wrap"><h2>Servizi</h2><div class="bento"><div class="tile t-mint"><h3>Semipermanente</h3><p>Mani curate, colore che dura.</p><span class="pr">€28</span></div><div class="tile t-pink"><h3>Ricostruzione gel</h3><p>Effetto naturale, forma perfetta.</p><span class="pr">€55</span></div><div class="tile t-butter"><h3>Pedicure</h3><p>Completa, con semipermanente.</p><span class="pr">€28</span></div><div class="tile t-lilac"><h3>Nail art</h3><p>Decorazioni a mano, su misura.</p><span class="pr">da €5</span></div></div>
+<p style="margin-top:20px"><a href="servizi.html" style="font-weight:800;text-decoration:underline">Tutti i servizi →</a></p></div></section>
+<section><div class="wrap"><h2>Chi siamo</h2>
+<p style="max-width:600px">Lulú Nails è il centro estetico di Largo Agosta: qualità alta, prezzi chiari e orari comodi — anche la domenica mattina.</p></div></section><footer><div class="wrap">Lulú Nails · Largo Agosta 30, 00171 Roma · Sito dimostrativo — prezzi e orari da confermare in negozio.</div></footer><div class="sticky"><a href="prenota.html">WhatsApp</a><a href="tel:+393778453405">Chiama</a><a href="listino.html">Prezzi</a></div>
 <script>
 var p=document.getElementById('mp'),b=document.getElementById('burger');
 function tog(o){p.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
 b.addEventListener('pointerdown',function(e){e.preventDefault();tog(true)});
-p.addEventListener('pointerdown',function(e){if(e.target===p||e.target.closest('[data-close]')||e.target.closest('a'))tog(false)});
+p.addEventListener('pointerdown',function(e){if(e.target===p||e.target.closest('[data-close]'))tog(false)});
 var bf=document.getElementById('bf');
 if(bf)bf.addEventListener('submit',function(e){e.preventDefault();
 var m='Ciao, vorrei prenotare: '+document.getElementById('bs').value;
